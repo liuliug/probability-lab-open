@@ -1,0 +1,7 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+export default defineConfig({
+  base: "/probability/",
+  plugins: [react()],
+  build: { outDir: "../static", emptyOutDir: true },
+});
