@@ -1,0 +1,9 @@
+{
+  "name": "probability-lab-server",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "dev": "python run.py",
+    "test": "npm --prefix frontend test"
+  }
+}

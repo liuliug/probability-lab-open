@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+instance/
+__pycache__/
+*.pyc
+.env
+frontend/node_modules/
+static/
+*.sqlite3
+*.key
+uploads/
+*.log
